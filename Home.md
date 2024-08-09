@@ -2,7 +2,7 @@ Management Network
 
 Network Security Group can be assigned to subnet level or to Virtual Machine Network Interface (NIC)
 
-Security Group will determine what traffic to check is that going to be webtraffic, connectivity to database, web, internet, etc.
+Security Group will determine what traffic to check is that going to be web traffic, connectivity to database, web, internet, etc.
 
 Inbound and Outbound Network Security Rules with in NSG
 
